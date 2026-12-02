@@ -1,0 +1,24 @@
+{
+  "label_source": "simulated promotions on published market histories",
+  "train_skus": 190,
+  "test_skus": 48,
+  "train_cases": 15200,
+  "test_cases": 3840,
+  "confusion": {
+    "tp": 1805,
+    "tn": 1920,
+    "fp": 0,
+    "fn": 115
+  },
+  "forecast_test_per_horizon": 1666,
+  "forecast": {
+    "1": {
+      "mae": 6469,
+      "baseline_mae": 6326
+    },
+    "7": {
+      "mae": 51018,
+      "baseline_mae": 43911
+    }
+  }
+}

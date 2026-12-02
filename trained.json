@@ -1,0 +1,4295 @@
+{
+  "weights": [
+    -2.6468143324085824,
+    8.352959161918317,
+    1.1554773670897507,
+    1.332579812446453,
+    23.495557822160745
+  ],
+  "forecasts": {
+    "iphone-17-pro-max-deep-blue-512-gb": {
+      "1": {
+        "price": 20900000,
+        "low": 20273000,
+        "high": 21527000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 20900000,
+        "low": 20273000,
+        "high": 21527000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "xiaomi-redmi-note-15-pro-8256gb-chernyi": {
+      "1": {
+        "price": 3650000,
+        "low": 3540500,
+        "high": 3759500,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 3650000,
+        "low": 3540500,
+        "high": 3759500,
+        "method": "trend",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "trimmer-philips-all-in-one-5000-series-mg592215": {
+      "1": {
+        "price": 859375,
+        "low": 833594,
+        "high": 885156,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 859375,
+        "low": 833594,
+        "high": 885156,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smart-chasy-apple-watch-10-series-titanium": {
+      "1": {
+        "price": 11423000,
+        "low": 11080310,
+        "high": 11765690,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 11423000,
+        "low": 11080310,
+        "high": 11765690,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "udlinitelnyi-kabel-dlia-usb-30-fleshki-klaviatury-myshi-i-printera----xxx0102-usbudlin-3usb": {
+      "1": {
+        "price": 78000,
+        "low": 75660,
+        "high": 80340,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 78000,
+        "low": 75660,
+        "high": 80340,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-galaxy-s25-ultra-12512-gb-titanium-gray": {
+      "1": {
+        "price": 15663000,
+        "low": 15193110,
+        "high": 16132890,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 15663000,
+        "low": 15193110,
+        "high": 16132890,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "apple-mac-mini-m4": {
+      "1": {
+        "price": 12480600,
+        "low": 12106182,
+        "high": 12855018,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 12480600,
+        "low": 12106182,
+        "high": 12855018,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "noutbuk-apple-macbook-pro-m4-241tb-2024-14-space-black": {
+      "1": {
+        "price": 34100000,
+        "low": 33077000,
+        "high": 35123000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 34100000,
+        "low": 33077000,
+        "high": 35123000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "tabletnitsa-konteiner-dlia-lekarstv-i-vitaminov----lola1-tab17-konfetn": {
+      "1": {
+        "price": 29990,
+        "low": 29090,
+        "high": 30890,
+        "method": "median",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 29990,
+        "low": 29090,
+        "high": 30890,
+        "method": "median",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "kukhonnaia-vytiazhka-vesta-pr-860-3": {
+      "1": {
+        "price": 729167,
+        "low": 707292,
+        "high": 751042,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 729167,
+        "low": 707292,
+        "high": 751042,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "diablo-luna-pauka-richard-knaak----kngmir-p03c241": {
+      "1": {
+        "price": 108800,
+        "low": 105536,
+        "high": 112064,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 108800,
+        "low": 105536,
+        "high": 112064,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "shariki-vozdushnye-nabor-dlia-prazdnika-i-fotozony-na-den-rozhdeniia----smixmar-paqillidi-alyi": {
+      "1": {
+        "price": 55950,
+        "low": 54272,
+        "high": 57628,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 55950,
+        "low": 53000,
+        "high": 58900,
+        "method": "last",
+        "mae": 1685.7142857142858,
+        "baseline_mae": 1685.7142857142858
+      }
+    },
+    "iphone-17-pro-12256-gb-cosmic-orange": {
+      "1": {
+        "price": 16590000,
+        "low": 16092300,
+        "high": 17087700,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 16590000,
+        "low": 16092300,
+        "high": 17087700,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "blender-braun-mq7087x": {
+      "1": {
+        "price": 1928000,
+        "low": 1870160,
+        "high": 1985840,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1928000,
+        "low": 1870160,
+        "high": 1985840,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "zhenskaia-kurtka-iz-eko-kozhi----lioncol-1166model-lazur-m": {
+      "1": {
+        "price": 277500,
+        "low": 269175,
+        "high": 285825,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 277500,
+        "low": 269175,
+        "high": 285825,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "noutbuk-apple-macbook-pro-14-m3": {
+      "1": {
+        "price": 27403200,
+        "low": 26581104,
+        "high": 28225296,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 27403200,
+        "low": 26581104,
+        "high": 28225296,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "fen-shchetka-philips-bha710": {
+      "1": {
+        "price": 1109000,
+        "low": 1075730,
+        "high": 1142270,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1109000,
+        "low": 1075730,
+        "high": 1142270,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smartfon-khonor-x6c-6gb-128gb-midnight-black": {
+      "1": {
+        "price": 2149000,
+        "low": 2084530,
+        "high": 2213470,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2149000,
+        "low": 2084530,
+        "high": 2213470,
+        "method": "trend",
+        "mae": 16043.285714285714,
+        "baseline_mae": 0
+      }
+    },
+    "leao-ice-1-5suv----zimnie-avtomobilnye-shiny-dlia-kholodnoi-snezhnoi-i-mokroi-dorogi----mchln-leao-21560r16-4-dona": {
+      "1": {
+        "price": 3498990,
+        "low": 3394020,
+        "high": 3603960,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 3498990,
+        "low": 3394020,
+        "high": 3603960,
+        "method": "trend",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "apple-mac-mini-m4-16256gb": {
+      "1": {
+        "price": 12480600,
+        "low": 12106182,
+        "high": 12855018,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 12480600,
+        "low": 12106182,
+        "high": 12855018,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "xiaomi-redmi-pad-2-pro-wi-fi-8256gb": {
+      "1": {
+        "price": 4202200,
+        "low": 4076134,
+        "high": 4328266,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 4202200,
+        "low": 4076134,
+        "high": 4328266,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "epiliator-philips-bre224": {
+      "1": {
+        "price": 515900,
+        "low": 500423,
+        "high": 531377,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 515900,
+        "low": 500423,
+        "high": 531377,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "kofe-v-zernakh-jum-espresso-vending-1-kg----jum-vend003": {
+      "1": {
+        "price": 247600,
+        "low": 240172,
+        "high": 255028,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 247600,
+        "low": 240172,
+        "high": 255028,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "vneshnii-akkumuliator-xiaomi-pb100dzm-10000-mah-225w-54282": {
+      "1": {
+        "price": 305000,
+        "low": 295850,
+        "high": 314150,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 305000,
+        "low": 295850,
+        "high": 314150,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "rascheska-vypriamitel-philips-stylecare-essential-bhh88000": {
+      "1": {
+        "price": 723000,
+        "low": 701310,
+        "high": 744690,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 723000,
+        "low": 701310,
+        "high": 744690,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "trimmer-philips-mg7920": {
+      "1": {
+        "price": 1128000,
+        "low": 1094160,
+        "high": 1161840,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1128000,
+        "low": 1094160,
+        "high": 1161840,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "xiaomi-redmi-note-15-pro-5g-8256-gb-glacier-blue": {
+      "1": {
+        "price": 4824000,
+        "low": 4679280,
+        "high": 4968720,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 4824000,
+        "low": 4679280,
+        "high": 4968720,
+        "method": "trend",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smart-chasy-xiaomi-mibro-watch-gs-pro": {
+      "1": {
+        "price": 849000,
+        "low": 823530,
+        "high": 874470,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 849000,
+        "low": 823530,
+        "high": 874470,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "futbolka-oversaiz-s-printom-t-sod----will-ts5050-khaki-l-9090": {
+      "1": {
+        "price": 80000,
+        "low": 77600,
+        "high": 82400,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 80000,
+        "low": 77600,
+        "high": 82400,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "muzhskie-kedy-cabani---belye----cabani0-lecce-belyi-41": {
+      "1": {
+        "price": 1280000,
+        "low": 1241600,
+        "high": 1318400,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1280000,
+        "low": 1241600,
+        "high": 1318400,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smart-chasy-apple-watch-ultra-2-milanese": {
+      "1": {
+        "price": 12303000,
+        "low": 11933910,
+        "high": 12672090,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 12303000,
+        "low": 11933910,
+        "high": 12672090,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "klassicheskie-zhenskie-tufli-s-remeshkom---dlia-shkoly-instituta-i-povsednevnoi-noski----famsh0p-clasmakas-chern-37": {
+      "1": {
+        "price": 126720,
+        "low": 122918,
+        "high": 130522,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 126720,
+        "low": 122918,
+        "high": 130522,
+        "method": "median",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "futbolka-oversaiz-s-printom-t-sod----will-ts5050-temnkor-xxxl-9090": {
+      "1": {
+        "price": 80000,
+        "low": 77600,
+        "high": 82400,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 80000,
+        "low": 77600,
+        "high": 82400,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-galaxy-s26-12256gb-black": {
+      "1": {
+        "price": 11999000,
+        "low": 11639030,
+        "high": 12358970,
+        "method": "last",
+        "mae": 28571.428571428572,
+        "baseline_mae": 28571.428571428572
+      },
+      "7": {
+        "price": 11999000,
+        "low": 11054556,
+        "high": 12943444,
+        "method": "trend",
+        "mae": 814286,
+        "baseline_mae": 171428.57142857142
+      }
+    },
+    "aerofritiurnitsa-philips-airfreyer-na332": {
+      "1": {
+        "price": 2099000,
+        "low": 2036030,
+        "high": 2161970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2099000,
+        "low": 2036030,
+        "high": 2161970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "hankook-kinergy----koreiskaia-vsesezonnaia-avtomobilnaia-shina-miagkaia-i-komfortnaia-v-dvizhenii----energyy-hankookkin-19565r15-4": {
+      "1": {
+        "price": 10990000,
+        "low": 10660300,
+        "high": 11319700,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 10990000,
+        "low": 10660300,
+        "high": 11319700,
+        "method": "median",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "miagkaia-igrushka-love-bear---45-55-sm----dem0712-yurakayq-sinii-yurak45": {
+      "1": {
+        "price": 108950,
+        "low": 105682,
+        "high": 112218,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 108950,
+        "low": 105682,
+        "high": 112218,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "iphone-17-pro-max-cosmic-orange-256-gb": {
+      "1": {
+        "price": 18200000,
+        "low": 17654000,
+        "high": 18746000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 18200000,
+        "low": 17654000,
+        "high": 18746000,
+        "method": "last",
+        "mae": 68571.42857142857,
+        "baseline_mae": 68571.42857142857
+      }
+    },
+    "xiaomi-15-black-12256-gb": {
+      "1": {
+        "price": 9698000,
+        "low": 9407060,
+        "high": 9988940,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 9698000,
+        "low": 9407060,
+        "high": 9988940,
+        "method": "trend",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "mnogofunktsionalnyi-derzhatel-avtomobilnyi-dlia-telefona-magnitnyi-na-lipkom-sloe-2": {
+      "1": {
+        "price": 59780,
+        "low": 57987,
+        "high": 61573,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 59780,
+        "low": 57987,
+        "high": 61573,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-ue75u8001fuxuz-smart-televizori": {
+      "1": {
+        "price": 13262000,
+        "low": 12864140,
+        "high": 13659860,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 13262000,
+        "low": 12864140,
+        "high": 13659860,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "blender-philips-hr3760": {
+      "1": {
+        "price": 2486979,
+        "low": 2412370,
+        "high": 2561588,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2486979,
+        "low": 2412370,
+        "high": 2561588,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "xiaomi-redmi-a7-pro-4128gb-black": {
+      "1": {
+        "price": 2214000,
+        "low": 2147580,
+        "high": 2280420,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2214000,
+        "low": 2147580,
+        "high": 2280420,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "pylesos-samsung-vcc4520s36": {
+      "1": {
+        "price": 1300000,
+        "low": 1261000,
+        "high": 1339000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1300000,
+        "low": 1261000,
+        "high": 1339000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smartfon-iphone-17-256gb-black-simesim": {
+      "1": {
+        "price": 13999000,
+        "low": 13579030,
+        "high": 14418970,
+        "method": "last",
+        "mae": 42857.142857142855,
+        "baseline_mae": 42857.142857142855
+      },
+      "7": {
+        "price": 13999000,
+        "low": 13579030,
+        "high": 14418970,
+        "method": "last",
+        "mae": 257142.85714285713,
+        "baseline_mae": 257142.85714285713
+      }
+    },
+    "oppo-a6x-4256gb-ledianoi-sinii": {
+      "1": {
+        "price": 4180000,
+        "low": 4054600,
+        "high": 4305400,
+        "method": "last",
+        "mae": 61285.71428571428,
+        "baseline_mae": 61285.71428571428
+      },
+      "7": {
+        "price": 4180000,
+        "low": 3538000,
+        "high": 4822000,
+        "method": "last",
+        "mae": 489857.14285714284,
+        "baseline_mae": 489857.14285714284
+      }
+    },
+    "redmi-note-15-6128-gb-glacier-blue": {
+      "1": {
+        "price": 2453000,
+        "low": 2379410,
+        "high": 2526590,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2453000,
+        "low": 2379410,
+        "high": 2526590,
+        "method": "trend",
+        "mae": 14042.42857142857,
+        "baseline_mae": 0
+      }
+    },
+    "mikser-philips-hr374500": {
+      "1": {
+        "price": 1181000,
+        "low": 1145570,
+        "high": 1216430,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1181000,
+        "low": 1145570,
+        "high": 1216430,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "ochistitel-i-osushitel-vozdukha-philips-de3203": {
+      "1": {
+        "price": 5664000,
+        "low": 5494080,
+        "high": 5833920,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 5664000,
+        "low": 5494080,
+        "high": 5833920,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "pylesos-samsung-vc20m253awrev": {
+      "1": {
+        "price": 1567000,
+        "low": 1519990,
+        "high": 1614010,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1567000,
+        "low": 1519990,
+        "high": 1614010,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "ruchnoi-otparivatel-philips-sth5030": {
+      "1": {
+        "price": 1193000,
+        "low": 1157210,
+        "high": 1228790,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1193000,
+        "low": 1157210,
+        "high": 1228790,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "troinik-razvetvitel-prikurivatelia-c-3-gnezdami-i-s-dvumia-usb": {
+      "1": {
+        "price": 87318,
+        "low": 84698,
+        "high": 89938,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 87318,
+        "low": 84698,
+        "high": 89938,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "ochistitel-vozdukha-philips-ac3220": {
+      "1": {
+        "price": 4538000,
+        "low": 4401860,
+        "high": 4674140,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 4538000,
+        "low": 4401860,
+        "high": 4674140,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "blender-philips-hr276500": {
+      "1": {
+        "price": 1301000,
+        "low": 1261970,
+        "high": 1340030,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1301000,
+        "low": 1261970,
+        "high": 1340030,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "otparivatel-philips-ste3180": {
+      "1": {
+        "price": 3254000,
+        "low": 3156380,
+        "high": 3351620,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 3254000,
+        "low": 3156380,
+        "high": 3351620,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "apple-ipad-a16-11-2025-wi-fi": {
+      "1": {
+        "price": 5800000,
+        "low": 5626000,
+        "high": 5974000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 5800000,
+        "low": 5626000,
+        "high": 5974000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smart-chasy-apple-watch-series-11": {
+      "1": {
+        "price": 5400000,
+        "low": 5238000,
+        "high": 5562000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 5400000,
+        "low": 5238000,
+        "high": 5562000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smartfon-samsung-galaxy-s26-ultra-5g-white-256-gb": {
+      "1": {
+        "price": 13445000,
+        "low": 13041650,
+        "high": 13848350,
+        "method": "last",
+        "mae": 35142.857142857145,
+        "baseline_mae": 35142.857142857145
+      },
+      "7": {
+        "price": 13445000,
+        "low": 13041650,
+        "high": 13848350,
+        "method": "last",
+        "mae": 219571.42857142858,
+        "baseline_mae": 219571.42857142858
+      }
+    },
+    "iphone-17-pro-max-deep-blue-256-gb": {
+      "1": {
+        "price": 18199000,
+        "low": 17653030,
+        "high": 18744970,
+        "method": "last",
+        "mae": 142.85714285714286,
+        "baseline_mae": 142.85714285714286
+      },
+      "7": {
+        "price": 18199000,
+        "low": 17653030,
+        "high": 18744970,
+        "method": "last",
+        "mae": 129000,
+        "baseline_mae": 129000
+      }
+    },
+    "toster-xiaomi-toaster": {
+      "1": {
+        "price": 630000,
+        "low": 611100,
+        "high": 648900,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 630000,
+        "low": 611100,
+        "high": 648900,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "futbolka-s-prikolami-khlopok----stritst-prikol01-zolkhaki-s-prikol1": {
+      "1": {
+        "price": 148500,
+        "low": 144045,
+        "high": 152955,
+        "method": "last",
+        "mae": 214.28571428571428,
+        "baseline_mae": 214.28571428571428
+      },
+      "7": {
+        "price": 148500,
+        "low": 144045,
+        "high": 152955,
+        "method": "last",
+        "mae": 214.28571428571428,
+        "baseline_mae": 214.28571428571428
+      }
+    },
+    "xiaomi-redmi-note-14-pro-5g-8256gb-moroznaia-sineva": {
+      "1": {
+        "price": 4945000,
+        "low": 4796650,
+        "high": 5093350,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 4945000,
+        "low": 4796650,
+        "high": 5093350,
+        "method": "trend",
+        "mae": 23071.428571428572,
+        "baseline_mae": 0
+      }
+    },
+    "uvlazhniaiushchii-filtr-nanocloud-philips-fy2401": {
+      "1": {
+        "price": 422000,
+        "low": 409340,
+        "high": 434660,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 422000,
+        "low": 409340,
+        "high": 434660,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "futbolka-polo-shkolnoe-leratutti-s-korotkim-rukavom-dlia-malchika-dlia-devochki----votonia-uzpoloboy1-zhelt-134": {
+      "1": {
+        "price": 57610,
+        "low": 55882,
+        "high": 59338,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 57610,
+        "low": 55882,
+        "high": 59338,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-galaxy-tab-s11-wi-fi-12128-gb": {
+      "1": {
+        "price": 9423000,
+        "low": 9140310,
+        "high": 9705690,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 9423000,
+        "low": 9140310,
+        "high": 9705690,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "redmi-note-15-pro-5g-black-8256-gb": {
+      "1": {
+        "price": 4250000,
+        "low": 4122500,
+        "high": 4377500,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 4250000,
+        "low": 4122500,
+        "high": 4377500,
+        "method": "trend",
+        "mae": 31060,
+        "baseline_mae": 0
+      }
+    },
+    "televizor-samsung-ue55du7100uxuz-smart": {
+      "1": {
+        "price": 6999000,
+        "low": 6789030,
+        "high": 7208970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 6999000,
+        "low": 6789030,
+        "high": 7208970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smartfon-samsung-galaxy-s26-5g-violet-256-gb": {
+      "1": {
+        "price": 12999000,
+        "low": 12609030,
+        "high": 13388970,
+        "method": "last",
+        "mae": 42857.142857142855,
+        "baseline_mae": 42857.142857142855
+      },
+      "7": {
+        "price": 12999000,
+        "low": 12609030,
+        "high": 13388970,
+        "method": "last",
+        "mae": 313984,
+        "baseline_mae": 313984
+      }
+    },
+    "premium-nabor-4-v-1-dlia-zhenshchin-tsepochka-koltso-16-20-sergi-braslet-van-cleef-stil----ladyxon-taqinchoq-mentol": {
+      "1": {
+        "price": 32990,
+        "low": 32000,
+        "high": 33980,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 32990,
+        "low": 32000,
+        "high": 33980,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "iphone-17-pro-max-cosmic-orange-512-gb": {
+      "1": {
+        "price": 20847000,
+        "low": 20221590,
+        "high": 21472410,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 20847000,
+        "low": 20221590,
+        "high": 21472410,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smartfon-honor-x9d-5g-679-amoled-snapdragon-6-gen-4-108-mp-8300-mach": {
+      "1": {
+        "price": 5175000,
+        "low": 5019750,
+        "high": 5330250,
+        "method": "last",
+        "mae": 82285.71428571429,
+        "baseline_mae": 82285.71428571429
+      },
+      "7": {
+        "price": 5175000,
+        "low": 4599000,
+        "high": 5751000,
+        "method": "last",
+        "mae": 440000,
+        "baseline_mae": 440000
+      }
+    },
+    "iphone-17-pro-max": {
+      "1": {
+        "price": 18557000,
+        "low": 18000290,
+        "high": 19113710,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 18557000,
+        "low": 18000290,
+        "high": 19113710,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-galaxy-a17-gray-8256-gb": {
+      "1": {
+        "price": 3119600,
+        "low": 3026012,
+        "high": 3213188,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 3119600,
+        "low": 3026012,
+        "high": 3213188,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "honor-x7e-6256gb-sinii": {
+      "1": {
+        "price": 3249000,
+        "low": 3151530,
+        "high": 3346470,
+        "method": "last",
+        "mae": 5571.428571428572,
+        "baseline_mae": 5571.428571428572
+      },
+      "7": {
+        "price": 3249000,
+        "low": 3151530,
+        "high": 3346470,
+        "method": "last",
+        "mae": 48485.71428571428,
+        "baseline_mae": 48485.71428571428
+      }
+    },
+    "smart-chasy-galaxy-watch-ultra-2025": {
+      "1": {
+        "price": 4579000,
+        "low": 4441630,
+        "high": 4716370,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 4579000,
+        "low": 4441630,
+        "high": 4716370,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "pylesos-samsung-vc21k5150hp": {
+      "1": {
+        "price": 2446000,
+        "low": 2372620,
+        "high": 2519380,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2446000,
+        "low": 2372620,
+        "high": 2519380,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-galaxy-a36-5g-8128-gb-black": {
+      "1": {
+        "price": 4099000,
+        "low": 3976030,
+        "high": 4221970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 4099000,
+        "low": 3976030,
+        "high": 4221970,
+        "method": "trend",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-galaxy-s25-fe-8128-gb-navy": {
+      "1": {
+        "price": 7669000,
+        "low": 6990000,
+        "high": 8348000,
+        "method": "last",
+        "mae": 194000,
+        "baseline_mae": 194000
+      },
+      "7": {
+        "price": 7669000,
+        "low": 7438930,
+        "high": 7899070,
+        "method": "last",
+        "mae": 97000,
+        "baseline_mae": 97000
+      }
+    },
+    "redmi-pad-2-pro-sim-silver-8256gb": {
+      "1": {
+        "price": 5250300,
+        "low": 5092791,
+        "high": 5407809,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 5250300,
+        "low": 5092791,
+        "high": 5407809,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "robot-pylesos-samsung-vr30t80313w": {
+      "1": {
+        "price": 5000000,
+        "low": 4850000,
+        "high": 5150000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 5000000,
+        "low": 4850000,
+        "high": 5150000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "planshet-apple-ipad-air-13-m3-2025-wi-fi": {
+      "1": {
+        "price": 10170000,
+        "low": 9864900,
+        "high": 10475100,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 10170000,
+        "low": 9864900,
+        "high": 10475100,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "epiliator-philips-bre275-satinelle-essential": {
+      "1": {
+        "price": 749000,
+        "low": 726530,
+        "high": 771470,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 749000,
+        "low": 726530,
+        "high": 771470,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "vypriamitel-philips-bhs378-straightcare-essential": {
+      "1": {
+        "price": 783000,
+        "low": 759510,
+        "high": 806490,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 783000,
+        "low": 759510,
+        "high": 806490,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "kulak-povorotnyi-stoika-tikomatizneksiiasparkkobaltlasettizhentramalibu----uhud033-kulak-2ml4197": {
+      "1": {
+        "price": 489000,
+        "low": 474330,
+        "high": 503670,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 489000,
+        "low": 474330,
+        "high": 503670,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "skatert-dorozhka-s-vostochnym-risunkom-17040----maliuz-6522-chern": {
+      "1": {
+        "price": 195000,
+        "low": 189150,
+        "high": 200850,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 195000,
+        "low": 189150,
+        "high": 200850,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "planshet-apple-ipad-pro-13-inch-m4-512gb-wi-fi": {
+      "1": {
+        "price": 18196000,
+        "low": 17650120,
+        "high": 18741880,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 18196000,
+        "low": 17650120,
+        "high": 18741880,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "xiaomi-redmi-15c": {
+      "1": {
+        "price": 2396000,
+        "low": 2324120,
+        "high": 2467880,
+        "method": "last",
+        "mae": 19022.428571428572,
+        "baseline_mae": 19022.428571428572
+      },
+      "7": {
+        "price": 2396000,
+        "low": 2262843,
+        "high": 2529157,
+        "method": "last",
+        "mae": 114277.42857142857,
+        "baseline_mae": 114277.42857142857
+      }
+    },
+    "elektrobritva-philips-s778659-shaver-series-7000": {
+      "1": {
+        "price": 2711000,
+        "low": 2629670,
+        "high": 2792330,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2711000,
+        "low": 2629670,
+        "high": 2792330,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-qe55s85fa-smart-televizori": {
+      "1": {
+        "price": 42000000,
+        "low": 40740000,
+        "high": 43260000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 42000000,
+        "low": 40740000,
+        "high": 43260000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "noutbuk-apple-macbook-air-13-m4": {
+      "1": {
+        "price": 15191000,
+        "low": 14735270,
+        "high": 15646730,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 15191000,
+        "low": 14735270,
+        "high": 15646730,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "apple-macbook-air-15-m4-10-c-cpu10-c-gpu16256gb-noutbuki": {
+      "1": {
+        "price": 18264400,
+        "low": 17716468,
+        "high": 18812332,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 18264400,
+        "low": 17716468,
+        "high": 18812332,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "vytiazhka-artel-art-0660-rainbow": {
+      "1": {
+        "price": 1223958,
+        "low": 1187239,
+        "high": 1260677,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1223958,
+        "low": 1187239,
+        "high": 1260677,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "apple-macbook-air-13-m1-mgn63rua-noutbuki": {
+      "1": {
+        "price": 11943800,
+        "low": 11585486,
+        "high": 12302114,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 11943800,
+        "low": 11585486,
+        "high": 12302114,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smartfon-samsung-galaxy-s26-ultra-5g": {
+      "1": {
+        "price": 13450000,
+        "low": 13046500,
+        "high": 13853500,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 13450000,
+        "low": 13046500,
+        "high": 13853500,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "robot-pylesos-xiaomi-robot-vacuum-x20-pro": {
+      "1": {
+        "price": 6290000,
+        "low": 6101300,
+        "high": 6478700,
+        "method": "last",
+        "mae": 44428.57142857143,
+        "baseline_mae": 44428.57142857143
+      },
+      "7": {
+        "price": 6290000,
+        "low": 5979000,
+        "high": 6601000,
+        "method": "last",
+        "mae": 217857.14285714287,
+        "baseline_mae": 217857.14285714287
+      }
+    },
+    "umnaia-kolonka-xiaomi-mi-smart-speaker": {
+      "1": {
+        "price": 687500,
+        "low": 666875,
+        "high": 708125,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 687500,
+        "low": 666875,
+        "high": 708125,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "pylesos-samsung-vcc5610x3wuz": {
+      "1": {
+        "price": 1179000,
+        "low": 1143630,
+        "high": 1214370,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1179000,
+        "low": 1143630,
+        "high": 1214370,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "planshet-apple-ipad-pro-129-m2-wi-fi-128gb": {
+      "1": {
+        "price": 11423000,
+        "low": 11080310,
+        "high": 11765690,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 11423000,
+        "low": 11080310,
+        "high": 11765690,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "xiaomi-mix-flip-512-gb-black": {
+      "1": {
+        "price": 13068000,
+        "low": 12675960,
+        "high": 13460040,
+        "method": "last",
+        "mae": 98285.71428571429,
+        "baseline_mae": 98285.71428571429
+      },
+      "7": {
+        "price": 13214550,
+        "low": 12526550,
+        "high": 13902550,
+        "method": "trend",
+        "mae": 393142.85714285716,
+        "baseline_mae": 393142.85714285716
+      }
+    },
+    "muzhskie-krossovki-iz-naturalnoi-kozhi----224022-kros01-indigo-43": {
+      "1": {
+        "price": 1000000,
+        "low": 970000,
+        "high": 1030000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1000000,
+        "low": 970000,
+        "high": 1030000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "apple-macbook-pro-14-m5-161tb": {
+      "1": {
+        "price": 24281000,
+        "low": 23552570,
+        "high": 25009430,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 24281000,
+        "low": 23552570,
+        "high": 25009430,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "umnye-chasy-galaxy-watch-6-44-mm": {
+      "1": {
+        "price": 2185000,
+        "low": 2119450,
+        "high": 2250550,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2185000,
+        "low": 2119450,
+        "high": 2250550,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "trimmer-philips-hc351015": {
+      "1": {
+        "price": 518000,
+        "low": 502460,
+        "high": 533540,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 518000,
+        "low": 502460,
+        "high": 533540,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "polusapogi-chernye-zhenskie-rieker----rieker-z718100-chern-37": {
+      "1": {
+        "price": 1757400,
+        "low": 1704678,
+        "high": 1810122,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1757400,
+        "low": 1704678,
+        "high": 1810122,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "zhenskii-braslet-obruch-s-emaliu-iz-nerzhaveiushchei-stali-raznye-dizainy-i-tsveta----soulcol-emal-lavand": {
+      "1": {
+        "price": 160000,
+        "low": 155200,
+        "high": 164800,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 160000,
+        "low": 155200,
+        "high": 164800,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "televizor-samsung-qe55qn70fauxuz-smart": {
+      "1": {
+        "price": 13117000,
+        "low": 12723490,
+        "high": 13510510,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 13117000,
+        "low": 8244000,
+        "high": 17990000,
+        "method": "last",
+        "mae": 2088428.5714285714,
+        "baseline_mae": 2088428.5714285714
+      }
+    },
+    "epiliator-philips-bre720": {
+      "1": {
+        "price": 1410000,
+        "low": 1367700,
+        "high": 1452300,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1410000,
+        "low": 1367700,
+        "high": 1452300,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smartfon-samsung-galaxy-s26-ultra-5g-black-256-gb": {
+      "1": {
+        "price": 13445000,
+        "low": 13041650,
+        "high": 13848350,
+        "method": "last",
+        "mae": 35142.857142857145,
+        "baseline_mae": 35142.857142857145
+      },
+      "7": {
+        "price": 13445000,
+        "low": 13041650,
+        "high": 13848350,
+        "method": "last",
+        "mae": 224428.57142857142,
+        "baseline_mae": 224428.57142857142
+      }
+    },
+    "epiliator-philips-bre710-epilator-series-8000": {
+      "1": {
+        "price": 919710,
+        "low": 892119,
+        "high": 947301,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 919710,
+        "low": 892119,
+        "high": 947301,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smartfon-aifon-17-256gb": {
+      "1": {
+        "price": 13699000,
+        "low": 13288030,
+        "high": 14109970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 13699000,
+        "low": 13288030,
+        "high": 14109970,
+        "method": "median",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "xiaomi-15-ultra-white-16512-gb": {
+      "1": {
+        "price": 14720000,
+        "low": 14278400,
+        "high": 15161600,
+        "method": "last",
+        "mae": 158428.57142857142,
+        "baseline_mae": 158428.57142857142
+      },
+      "7": {
+        "price": 15493645,
+        "low": 14384645,
+        "high": 16602645,
+        "method": "trend",
+        "mae": 814543.1428571428,
+        "baseline_mae": 633714.2857142857
+      }
+    },
+    "xiaomi-redmi-15-midnight-black-8256-gb": {
+      "1": {
+        "price": 2699000,
+        "low": 2618030,
+        "high": 2779970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2740450,
+        "low": 2550600,
+        "high": 2930300,
+        "method": "trend",
+        "mae": 126161.71428571429,
+        "baseline_mae": 11842.857142857143
+      }
+    },
+    "diska-dlia-avtomobilia-r17-5421-4-100-black-4sht": {
+      "1": {
+        "price": 5922100,
+        "low": 5744437,
+        "high": 6099763,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 5922100,
+        "low": 5744437,
+        "high": 6099763,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smartfon-apple-iphone-16-pro-max-256-gb": {
+      "1": {
+        "price": 16111000,
+        "low": 15627670,
+        "high": 16594330,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 16111000,
+        "low": 15627670,
+        "high": 16594330,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "xiaomi-15-12512-gb-liquid-silver": {
+      "1": {
+        "price": 10251000,
+        "low": 9943470,
+        "high": 10558530,
+        "method": "last",
+        "mae": 110285.71428571429,
+        "baseline_mae": 110285.71428571429
+      },
+      "7": {
+        "price": 10788868,
+        "low": 10016868,
+        "high": 11560868,
+        "method": "trend",
+        "mae": 566832,
+        "baseline_mae": 441142.85714285716
+      }
+    },
+    "samsung-galaxy-a17-gray-6128-gb": {
+      "1": {
+        "price": 2810000,
+        "low": 2725700,
+        "high": 2894300,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2810000,
+        "low": 2725700,
+        "high": 2894300,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "elektrochainik-philips-hd9314": {
+      "1": {
+        "price": 569000,
+        "low": 551930,
+        "high": 586070,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 569000,
+        "low": 551930,
+        "high": 586070,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "detskie-futbolnye-getry-vysokie-podkhodiashchie-dlia-detei-ot-6-do-12-let----audelle-kichikgetra-chern-8yosh-1dona": {
+      "1": {
+        "price": 23900,
+        "low": 23183,
+        "high": 24617,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 23900,
+        "low": 23183,
+        "high": 24617,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "blender-philips-hr3770": {
+      "1": {
+        "price": 3099000,
+        "low": 3006030,
+        "high": 3191970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 3099000,
+        "low": 3006030,
+        "high": 3191970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "zhenskii-elegantnyi-braslet-s-kamniami-stilnoe-ukrashenie-na-ruku----zebu-tulubbraslet-rozov": {
+      "1": {
+        "price": 40000,
+        "low": 38800,
+        "high": 41200,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 40000,
+        "low": 38800,
+        "high": 41200,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "televizor-samsung-ue85du7100uxuz-smart": {
+      "1": {
+        "price": 23255000,
+        "low": 22557350,
+        "high": 23952650,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 23255000,
+        "low": 22557350,
+        "high": 23952650,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "lakirovannye-tufli-mary-jane----elegantnye-udobnye-i-legko-sochetaiutsia-s-liubym-obrazom----dina000-kapalak-belyi-38": {
+      "1": {
+        "price": 225000,
+        "low": 218250,
+        "high": 231750,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 225000,
+        "low": 218250,
+        "high": 231750,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smartfon-xiaomi-redmi-note-15-pro-12512-gb-200-mp-kamera-677-fhd-amoled-6500-mach-2": {
+      "1": {
+        "price": 5799000,
+        "low": 5625030,
+        "high": 5972970,
+        "method": "median",
+        "mae": 46005.142857142855,
+        "baseline_mae": 11852
+      },
+      "7": {
+        "price": 5799000,
+        "low": 5625030,
+        "high": 5972970,
+        "method": "last",
+        "mae": 118586.85714285714,
+        "baseline_mae": 118586.85714285714
+      }
+    },
+    "samsung-galaxy-a57-8256gb-gray": {
+      "1": {
+        "price": 5999000,
+        "low": 5819030,
+        "high": 6178970,
+        "method": "last",
+        "mae": 3239.5714285714284,
+        "baseline_mae": 3239.5714285714284
+      },
+      "7": {
+        "price": 5999000,
+        "low": 5299000,
+        "high": 6699000,
+        "method": "last",
+        "mae": 213764.85714285713,
+        "baseline_mae": 213764.85714285713
+      }
+    },
+    "zaryadlash-kabeli-inkax-cb46-micro-1m": {
+      "1": {
+        "price": 19000,
+        "low": 18430,
+        "high": 19570,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 19000,
+        "low": 18430,
+        "high": 19570,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "iphone-air-12256-gb-sky-blue": {
+      "1": {
+        "price": 13199000,
+        "low": 12803030,
+        "high": 13594970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 13199000,
+        "low": 12803030,
+        "high": 13594970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "honor-x7e-6256gb-chernyi": {
+      "1": {
+        "price": 3249000,
+        "low": 3151530,
+        "high": 3346470,
+        "method": "last",
+        "mae": 5571.428571428572,
+        "baseline_mae": 5571.428571428572
+      },
+      "7": {
+        "price": 3249000,
+        "low": 3151530,
+        "high": 3346470,
+        "method": "last",
+        "mae": 48485.71428571428,
+        "baseline_mae": 48485.71428571428
+      }
+    },
+    "zhenskie-mokasiny-lofery-razmery-37-41----irrshop-06401002005000000-kremov-39": {
+      "1": {
+        "price": 71000,
+        "low": 68870,
+        "high": 73130,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 45497,
+        "low": 1,
+        "high": 123497,
+        "method": "trend",
+        "mae": 76586,
+        "baseline_mae": 0
+      }
+    },
+    "apple-iphone-17-pro-12256gb-serebristyi": {
+      "1": {
+        "price": 17999000,
+        "low": 17459030,
+        "high": 18538970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 17999000,
+        "low": 17459030,
+        "high": 18538970,
+        "method": "last",
+        "mae": 229142.85714285713,
+        "baseline_mae": 229142.85714285713
+      }
+    },
+    "riukzak-zhenskii-so-zvezdami-shkolnyi-portfel-dlia-devochek-y2k----funkids-ruykyul-konfetn": {
+      "1": {
+        "price": 135000,
+        "low": 130950,
+        "high": 139050,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 135000,
+        "low": 130950,
+        "high": 139050,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "blender-philips-hr254501": {
+      "1": {
+        "price": 1024000,
+        "low": 993280,
+        "high": 1054720,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1024000,
+        "low": 993280,
+        "high": 1054720,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "kniga-milk-and-honey-belye-stikhi-pokorivshie-mir-kaur-rupi----kkk-kkkrkmahbs": {
+      "1": {
+        "price": 69000,
+        "low": 66930,
+        "high": 71070,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 69000,
+        "low": 66930,
+        "high": 71070,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "xiaomi-15-white-12256-gb": {
+      "1": {
+        "price": 9606000,
+        "low": 9317820,
+        "high": 9894180,
+        "method": "last",
+        "mae": 72285.71428571429,
+        "baseline_mae": 72285.71428571429
+      },
+      "7": {
+        "price": 9645947,
+        "low": 9139947,
+        "high": 10151947,
+        "method": "trend",
+        "mae": 343729.5714285714,
+        "baseline_mae": 289142.85714285716
+      }
+    },
+    "uvlazhniaiushchii-filtr-philips-nanocloud-fy5156": {
+      "1": {
+        "price": 639000,
+        "low": 619830,
+        "high": 658170,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 639000,
+        "low": 619830,
+        "high": 658170,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "umnye-chasy-galaxy-watch-8": {
+      "1": {
+        "price": 2988000,
+        "low": 2898360,
+        "high": 3077640,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2988000,
+        "low": 2898360,
+        "high": 3077640,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "trimmer-philips-bt123518": {
+      "1": {
+        "price": 473000,
+        "low": 458810,
+        "high": 487190,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 473000,
+        "low": 458810,
+        "high": 487190,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "utiug-philips-dst7030": {
+      "1": {
+        "price": 1199000,
+        "low": 1163030,
+        "high": 1234970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1199000,
+        "low": 1163030,
+        "high": 1234970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "redmi-note-15-black-8256-gb": {
+      "1": {
+        "price": 2619000,
+        "low": 2540430,
+        "high": 2697570,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2619000,
+        "low": 2540430,
+        "high": 2697570,
+        "method": "trend",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "televizor-samsung-qled-qeq7faauxua": {
+      "1": {
+        "price": 7530000,
+        "low": 7304100,
+        "high": 7755900,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 7530000,
+        "low": 7304100,
+        "high": 7755900,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smartfon-samsung-galaxy-s26-ultra-5g-violet-512-gb": {
+      "1": {
+        "price": 15999000,
+        "low": 15519030,
+        "high": 16478970,
+        "method": "last",
+        "mae": 57142.857142857145,
+        "baseline_mae": 57142.857142857145
+      },
+      "7": {
+        "price": 15999000,
+        "low": 15519030,
+        "high": 16478970,
+        "method": "last",
+        "mae": 395540.28571428574,
+        "baseline_mae": 395540.28571428574
+      }
+    },
+    "solntsezashchitnye-ochki-dlia-zhenshchin----sboptik-3166-khrom": {
+      "1": {
+        "price": 69000,
+        "low": 66930,
+        "high": 71070,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 69000,
+        "low": 66930,
+        "high": 71070,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "aerogril-xiaomi-air-fryer-essential-6l": {
+      "1": {
+        "price": 1259000,
+        "low": 1221230,
+        "high": 1296770,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1259000,
+        "low": 1221230,
+        "high": 1296770,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-gusto-3-cdma-black": {
+      "1": {
+        "price": 4450000,
+        "low": 4316500,
+        "high": 4583500,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 4450000,
+        "low": 4316500,
+        "high": 4583500,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "komplekt-odezhdy-dlia-malysha-2-predmeta-3-6-9-mesiatsev-koftochka-i-shtanishki----hugme-star-konfetn-69mes": {
+      "1": {
+        "price": 84000,
+        "low": 81480,
+        "high": 86520,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 84000,
+        "low": 81480,
+        "high": 86520,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "detskie-cheshki-dlia-tantsev-i-baleta----dlia-devochek-i-malchikov-miagkie-i-udobnye----mysf-aaa007-belyi-39": {
+      "1": {
+        "price": 28740,
+        "low": 27878,
+        "high": 29602,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 28740,
+        "low": 27878,
+        "high": 29602,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "monoblok-apple-imac-24-m3-108512gb": {
+      "1": {
+        "price": 27913600,
+        "low": 27076192,
+        "high": 28751008,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 27913600,
+        "low": 27076192,
+        "high": 28751008,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "futbolka-oversaiz-s-printom-t-sod----will-ts5050-khaki-xl-9090": {
+      "1": {
+        "price": 80000,
+        "low": 77600,
+        "high": 82400,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 80000,
+        "low": 77600,
+        "high": 82400,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "xiaomi-14t-12512-gb": {
+      "1": {
+        "price": 6445000,
+        "low": 6251650,
+        "high": 6638350,
+        "method": "last",
+        "mae": 48571.42857142857,
+        "baseline_mae": 48571.42857142857
+      },
+      "7": {
+        "price": 6518562,
+        "low": 6178562,
+        "high": 6858562,
+        "method": "trend",
+        "mae": 217013.57142857142,
+        "baseline_mae": 194285.7142857143
+      }
+    },
+    "muzhskie-sportivnye-noski-na-dlinnom-i-korotkom-kabluke-5-10-par-v-komplekte-razmer-38-43----josocks-jo02-zhelt-4244-5": {
+      "1": {
+        "price": 29500,
+        "low": 28615,
+        "high": 30385,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 29500,
+        "low": 28615,
+        "high": 30385,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "mashinka-dlia-strizhki-philips-hc350415": {
+      "1": {
+        "price": 482000,
+        "low": 467540,
+        "high": 496460,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 482000,
+        "low": 467540,
+        "high": 496460,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "xiaomi-15-ultra-16512gb-chernyi": {
+      "1": {
+        "price": 14720000,
+        "low": 14278400,
+        "high": 15161600,
+        "method": "last",
+        "mae": 158428.57142857142,
+        "baseline_mae": 158428.57142857142
+      },
+      "7": {
+        "price": 15829000,
+        "low": 14720000,
+        "high": 16938000,
+        "method": "trend",
+        "mae": 654376.2857142857,
+        "baseline_mae": 475285.71428571426
+      }
+    },
+    "elektrochainik-philips-hd935091": {
+      "1": {
+        "price": 783000,
+        "low": 759510,
+        "high": 806490,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 783000,
+        "low": 759510,
+        "high": 806490,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "xiaomi-mi-power-bank-20000mah-white": {
+      "1": {
+        "price": 460000,
+        "low": 446200,
+        "high": 473800,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 460000,
+        "low": 446200,
+        "high": 473800,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "utiug-philips-dst7040": {
+      "1": {
+        "price": 1067708,
+        "low": 1035677,
+        "high": 1099739,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1067708,
+        "low": 1035677,
+        "high": 1099739,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smartfon-redmi-note-15-pro-8gb-256gb-titanovyi": {
+      "1": {
+        "price": 4193000,
+        "low": 4067210,
+        "high": 4318790,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 4193000,
+        "low": 4067210,
+        "high": 4318790,
+        "method": "trend",
+        "mae": 13624.285714285714,
+        "baseline_mae": 0
+      }
+    },
+    "smart-chasy-apple-watch-series-10-gps-cellular-aluminum": {
+      "1": {
+        "price": 5338000,
+        "low": 5177860,
+        "high": 5498140,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 5338000,
+        "low": 5177860,
+        "high": 5498140,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "hikvision-ds-3e0109p-emc-kommutatori": {
+      "1": {
+        "price": 589000,
+        "low": 571330,
+        "high": 606670,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 589000,
+        "low": 571330,
+        "high": 606670,
+        "method": "last",
+        "mae": 1428.5714285714287,
+        "baseline_mae": 1428.5714285714287
+      }
+    },
+    "konditsioner-invertornyi-artel-marvarid-12be-2": {
+      "1": {
+        "price": 3639000,
+        "low": 3529830,
+        "high": 3748170,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 3639000,
+        "low": 3529830,
+        "high": 3748170,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "besprovodnaia-mysh-apple-magic-mouse-4": {
+      "1": {
+        "price": 1600000,
+        "low": 1552000,
+        "high": 1648000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1600000,
+        "low": 1552000,
+        "high": 1648000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "kofemashina-kapsulnaia-philips-lm9012": {
+      "1": {
+        "price": 1988000,
+        "low": 1928360,
+        "high": 2047640,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1988000,
+        "low": 1928360,
+        "high": 2047640,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "avtomagnitola-xiaomi-ecosystem": {
+      "1": {
+        "price": 1387562,
+        "low": 1345935,
+        "high": 1429189,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1387562,
+        "low": 1345935,
+        "high": 1429189,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "noutbuk-apple-macbook-air-13-m4-161tb": {
+      "1": {
+        "price": 20411600,
+        "low": 19799252,
+        "high": 21023948,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 20411600,
+        "low": 19799252,
+        "high": 21023948,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-galaxy-a57-8128-gb-navy": {
+      "1": {
+        "price": 5299000,
+        "low": 5140030,
+        "high": 5457970,
+        "method": "last",
+        "mae": 5714.285714285715,
+        "baseline_mae": 5714.285714285715
+      },
+      "7": {
+        "price": 5299000,
+        "low": 5140030,
+        "high": 5457970,
+        "method": "last",
+        "mae": 24285.714285714286,
+        "baseline_mae": 24285.714285714286
+      }
+    },
+    "xiaomi-pad-7-blue-8128gb": {
+      "1": {
+        "price": 4399000,
+        "low": 4267030,
+        "high": 4530970,
+        "method": "last",
+        "mae": 4285.714285714285,
+        "baseline_mae": 4285.714285714285
+      },
+      "7": {
+        "price": 4399000,
+        "low": 4267030,
+        "high": 4530970,
+        "method": "last",
+        "mae": 30000,
+        "baseline_mae": 30000
+      }
+    },
+    "ipad-pro-11-m5-wi-fi-256-gb": {
+      "1": {
+        "price": 14291000,
+        "low": 13862270,
+        "high": 14719730,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 14291000,
+        "low": 13809000,
+        "high": 14773000,
+        "method": "last",
+        "mae": 206571.42857142858,
+        "baseline_mae": 206571.42857142858
+      }
+    },
+    "samsung-galaxy-tab-s10-fe-wi-fi-8128": {
+      "1": {
+        "price": 5844000,
+        "low": 5668680,
+        "high": 6019320,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 5844000,
+        "low": 5507000,
+        "high": 6181000,
+        "method": "last",
+        "mae": 96285.71428571429,
+        "baseline_mae": 96285.71428571429
+      }
+    },
+    "elektrobritva-philips-s558310-shaver-series-5000": {
+      "1": {
+        "price": 1422000,
+        "low": 1379340,
+        "high": 1464660,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1422000,
+        "low": 1379340,
+        "high": 1464660,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "iphone-air": {
+      "1": {
+        "price": 13199000,
+        "low": 12803030,
+        "high": 13594970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 13199000,
+        "low": 12803030,
+        "high": 13594970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "perekrestok-voronov----stbooks-perekrestokvoronov-tverdyi": {
+      "1": {
+        "price": 135000,
+        "low": 130950,
+        "high": 139050,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 135000,
+        "low": 130950,
+        "high": 139050,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "aerogril-philips-hd925780": {
+      "1": {
+        "price": 3309000,
+        "low": 3209730,
+        "high": 3408270,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 3309000,
+        "low": 3209730,
+        "high": 3408270,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-rt47cg6442s9wt-muzlatgichi": {
+      "1": {
+        "price": 11522000,
+        "low": 11176340,
+        "high": 11867660,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 11522000,
+        "low": 11176340,
+        "high": 11867660,
+        "method": "trend",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "televizor-samsung-qe50q7faa-smart": {
+      "1": {
+        "price": 6884000,
+        "low": 6677480,
+        "high": 7090520,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 6884000,
+        "low": 6169000,
+        "high": 7599000,
+        "method": "last",
+        "mae": 306428.5714285714,
+        "baseline_mae": 306428.5714285714
+      }
+    },
+    "redmi-pad-2-pro-sim-grey-6128gb": {
+      "1": {
+        "price": 4579500,
+        "low": 4442115,
+        "high": 4716885,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 4579500,
+        "low": 4442115,
+        "high": 4716885,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "apple-magic-mouse-3": {
+      "1": {
+        "price": 1138000,
+        "low": 1103860,
+        "high": 1172140,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1138000,
+        "low": 1103860,
+        "high": 1172140,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "nabor-aksessuarov-dlia-volos-dlia-devochek-rezinki-zakolki-zazhimy-i-ukrasheniia-dlia-prichiosok----zakolky-zakolkalartoplami-temnroz": {
+      "1": {
+        "price": 25000,
+        "low": 24250,
+        "high": 25750,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 25000,
+        "low": 24250,
+        "high": 25750,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "asus-rog-oled-27-qhd-360hz-igrovoi-monitor----compix-rog360": {
+      "1": {
+        "price": 10490000,
+        "low": 10175300,
+        "high": 10804700,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 10490000,
+        "low": 10175300,
+        "high": 10804700,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-qe55q8faa-smart-televizori": {
+      "1": {
+        "price": 12424000,
+        "low": 12051280,
+        "high": 12796720,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 12424000,
+        "low": 12051280,
+        "high": 12796720,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "noutbuk-apple-macbook-pro-m4-241tb-2024-14": {
+      "1": {
+        "price": 34100000,
+        "low": 33077000,
+        "high": 35123000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 34100000,
+        "low": 33077000,
+        "high": 35123000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "plechevoi-remen-dlia-sumki-s-regulirovkoi-dliny-i-zolotistoi-furnituroi----kiubok-remensvetlye-ngolub": {
+      "1": {
+        "price": 53000,
+        "low": 51410,
+        "high": 54590,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 53000,
+        "low": 51410,
+        "high": 54590,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "apple-ipad-mini-6-wi-fi": {
+      "1": {
+        "price": 7158000,
+        "low": 6943260,
+        "high": 7372740,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 7158000,
+        "low": 6943260,
+        "high": 7372740,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "monoblok-apple-imac-24-m3-88256-gb": {
+      "1": {
+        "price": 23015300,
+        "low": 22324841,
+        "high": 23705759,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 23015300,
+        "low": 22324841,
+        "high": 23705759,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "trimmer-philips-bt320813": {
+      "1": {
+        "price": 748000,
+        "low": 725560,
+        "high": 770440,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 748000,
+        "low": 725560,
+        "high": 770440,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "trimmer-philips-mg3710": {
+      "1": {
+        "price": 646601,
+        "low": 627203,
+        "high": 665999,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 646601,
+        "low": 627203,
+        "high": 665999,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "stiralnaia-mashina-poluavtomat-artel-art-tg90p-city-01-9-kg": {
+      "1": {
+        "price": 2049000,
+        "low": 1987530,
+        "high": 2110470,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2049000,
+        "low": 1987530,
+        "high": 2110470,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "epiliator-philips-bre255-satinelle-essential": {
+      "1": {
+        "price": 759000,
+        "low": 736230,
+        "high": 781770,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 759000,
+        "low": 736230,
+        "high": 781770,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smart-chasy-apple-watch-se-3": {
+      "1": {
+        "price": 3831000,
+        "low": 3716070,
+        "high": 3945930,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 3831000,
+        "low": 3716070,
+        "high": 3945930,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "trimmer-philips-qp6530-oneblade-pro": {
+      "1": {
+        "price": 1380000,
+        "low": 1338600,
+        "high": 1421400,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1380000,
+        "low": 1338600,
+        "high": 1421400,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "redmi-pad-2-pro-sim": {
+      "1": {
+        "price": 4579500,
+        "low": 4442115,
+        "high": 4716885,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 4579500,
+        "low": 4442115,
+        "high": 4716885,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-galaxy-a17-black-6128-gb": {
+      "1": {
+        "price": 2810000,
+        "low": 2725700,
+        "high": 2894300,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2810000,
+        "low": 2725700,
+        "high": 2894300,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "blender-philips-hr2683": {
+      "1": {
+        "price": 1079000,
+        "low": 1046630,
+        "high": 1111370,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1079000,
+        "low": 1046630,
+        "high": 1111370,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "plakat-na-stenu-artery-koshki-dekorativnyi-poster-a3-interernyi-dekor-297x42-sm----artery-plakat03-limon-bz": {
+      "1": {
+        "price": 49000,
+        "low": 47530,
+        "high": 50470,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 49000,
+        "low": 47530,
+        "high": 50470,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "metallicheskaia-tablichka-reserved-dlia-stolov-v-restoranakh-i-kafe-stolik-zabronirovan----wishli-reserved2-serebrn": {
+      "1": {
+        "price": 64350,
+        "low": 62420,
+        "high": 66280,
+        "method": "last",
+        "mae": 92.85714285714286,
+        "baseline_mae": 92.85714285714286
+      },
+      "7": {
+        "price": 64350,
+        "low": 62420,
+        "high": 66280,
+        "method": "last",
+        "mae": 371.42857142857144,
+        "baseline_mae": 371.42857142857144
+      }
+    },
+    "besprovodnye-tws-naushniki-redmi-buds-6-play-globalnaia-versiia----tcp-rb6p-chern": {
+      "1": {
+        "price": 169000,
+        "low": 163930,
+        "high": 174070,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 169000,
+        "low": 163930,
+        "high": 174070,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "xiaomi-14t-12256gb-titanovo-chernyi": {
+      "1": {
+        "price": 5929000,
+        "low": 5751130,
+        "high": 6106870,
+        "method": "last",
+        "mae": 44714.28571428572,
+        "baseline_mae": 44714.28571428572
+      },
+      "7": {
+        "price": 5996125,
+        "low": 5683125,
+        "high": 6309125,
+        "method": "trend",
+        "mae": 179106.42857142858,
+        "baseline_mae": 178857.14285714287
+      }
+    },
+    "tetrad-bg-mix-12-devochki-liniia-18-listov----deskfor-p10500a-pudr": {
+      "1": {
+        "price": 8000,
+        "low": 7760,
+        "high": 8240,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 8000,
+        "low": 7760,
+        "high": 8240,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "elektrobritva-philips-sp9871": {
+      "1": {
+        "price": 6085000,
+        "low": 5902450,
+        "high": 6267550,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 6085000,
+        "low": 5902450,
+        "high": 6267550,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "xiaomi-redmi-note-14s-ocean-blue-8128-gb": {
+      "1": {
+        "price": 2799000,
+        "low": 2715030,
+        "high": 2882970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2799000,
+        "low": 2715030,
+        "high": 2882970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "monoblok-apple-imac-24-m3-10161tb": {
+      "1": {
+        "price": 39145700,
+        "low": 37971329,
+        "high": 40320071,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 39145700,
+        "low": 37971329,
+        "high": 40320071,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "ipad-air-11-m3-wi-fi-256-gb": {
+      "1": {
+        "price": 10170000,
+        "low": 9864900,
+        "high": 10475100,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 10170000,
+        "low": 9864900,
+        "high": 10475100,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "vytiazhka-artel-art-1160-rapido-touch": {
+      "1": {
+        "price": 1914063,
+        "low": 1856641,
+        "high": 1971485,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1914063,
+        "low": 1856641,
+        "high": 1971485,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-galaxy-tab-s10-ultra-5g-12256gb-graphite": {
+      "1": {
+        "price": 15195000,
+        "low": 14739150,
+        "high": 15650850,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 15195000,
+        "low": 14739150,
+        "high": 15650850,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-galaxy-s25-12256-gb-navy": {
+      "1": {
+        "price": 11985000,
+        "low": 11625450,
+        "high": 12344550,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 11985000,
+        "low": 11625450,
+        "high": 12344550,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "xiaomi-redmi-note-15-6128gb-forest-green": {
+      "1": {
+        "price": 2349000,
+        "low": 2278530,
+        "high": 2419470,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2349000,
+        "low": 2278530,
+        "high": 2419470,
+        "method": "trend",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "epiliator-philips-bre285-satinelle-essential": {
+      "1": {
+        "price": 988000,
+        "low": 958360,
+        "high": 1017640,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 988000,
+        "low": 958360,
+        "high": 1017640,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "honor-400-pro-12512gb-lunnyi-seryi": {
+      "1": {
+        "price": 7993000,
+        "low": 7753210,
+        "high": 8232790,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 7993000,
+        "low": 7753210,
+        "high": 8232790,
+        "method": "trend",
+        "mae": 118673.28571428571,
+        "baseline_mae": 0
+      }
+    },
+    "utiug-philips-dst7060": {
+      "1": {
+        "price": 1379000,
+        "low": 1337630,
+        "high": 1420370,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1379000,
+        "low": 1337630,
+        "high": 1420370,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "vypriamitel-philips-bhs375-straightcare-essential": {
+      "1": {
+        "price": 542000,
+        "low": 525740,
+        "high": 558260,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 542000,
+        "low": 525740,
+        "high": 558260,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "berushi-dlia-ushei-shumopodavliaiushchie-s-keisom-1-para----salemk-berushka-lzelen-berush2": {
+      "1": {
+        "price": 12000,
+        "low": 11640,
+        "high": 12360,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 12000,
+        "low": 11640,
+        "high": 12360,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-galaxy-tab-s10-fe-5g-12256gb-graphite": {
+      "1": {
+        "price": 9158000,
+        "low": 8883260,
+        "high": 9432740,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 9158000,
+        "low": 8883260,
+        "high": 9432740,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "epiliator-philips-bre235-satinelle-essential": {
+      "1": {
+        "price": 710000,
+        "low": 688700,
+        "high": 731300,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 710000,
+        "low": 688700,
+        "high": 731300,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "pencil-pro-apple-2024": {
+      "1": {
+        "price": 1795000,
+        "low": 1741150,
+        "high": 1848850,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1795000,
+        "low": 1741150,
+        "high": 1848850,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "trimmer-dlia-tela-philips-series-1000-bodygroom-vodonepronitsaemyi-s-nasadkoi-3-mm----knop-philips100": {
+      "1": {
+        "price": 492000,
+        "low": 477240,
+        "high": 506760,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 492000,
+        "low": 477240,
+        "high": 506760,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "super-klei-sekundnyi-prozrachnyi-universalnyi-502-5sht----kanstuz-guzel-guzel3": {
+      "1": {
+        "price": 33000,
+        "low": 32010,
+        "high": 33990,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 33000,
+        "low": 32010,
+        "high": 33990,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smartfon-iphone-17-256gb-white-a3520": {
+      "1": {
+        "price": 13999000,
+        "low": 13579030,
+        "high": 14418970,
+        "method": "last",
+        "mae": 42857.142857142855,
+        "baseline_mae": 42857.142857142855
+      },
+      "7": {
+        "price": 13999000,
+        "low": 13579030,
+        "high": 14418970,
+        "method": "last",
+        "mae": 257142.85714285713,
+        "baseline_mae": 257142.85714285713
+      }
+    },
+    "mikrovolnovaia-pech-samsung-me81arwuz": {
+      "1": {
+        "price": 1599000,
+        "low": 1551030,
+        "high": 1646970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1599000,
+        "low": 1551030,
+        "high": 1646970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "videoregistrator-xiaomi-mi-70mai-rearview-dash-cam-d07-zadniaia-kamera": {
+      "1": {
+        "price": 3926928,
+        "low": 3809120,
+        "high": 4044736,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 3926928,
+        "low": 3809120,
+        "high": 4044736,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-galaxy-a07-black-4128-gb": {
+      "1": {
+        "price": 2000000,
+        "low": 1940000,
+        "high": 2060000,
+        "method": "last",
+        "mae": 18124.14285714286,
+        "baseline_mae": 18124.14285714286
+      },
+      "7": {
+        "price": 2000000,
+        "low": 1873131,
+        "high": 2126869,
+        "method": "last",
+        "mae": 108744.85714285714,
+        "baseline_mae": 108744.85714285714
+      }
+    },
+    "khrustalnye-kovry-dlia-prikhozhikh-koridorov-i-vkhodnykh-zon----gilamca-dahliz2-fiolet-120x140": {
+      "1": {
+        "price": 157010,
+        "low": 152300,
+        "high": 161720,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 157010,
+        "low": 117010,
+        "high": 197010,
+        "method": "last",
+        "mae": 22857.14285714286,
+        "baseline_mae": 22857.14285714286
+      }
+    },
+    "planshet-apple-ipad-pro-129-m2-wi-fi": {
+      "1": {
+        "price": 11423000,
+        "low": 11080310,
+        "high": 11765690,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 11423000,
+        "low": 11080310,
+        "high": 11765690,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "trimmer-philips-mg5930": {
+      "1": {
+        "price": 1028000,
+        "low": 997160,
+        "high": 1058840,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1028000,
+        "low": 997160,
+        "high": 1058840,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "vypriamitel-dlia-volos-philips-bhs51000": {
+      "1": {
+        "price": 1100000,
+        "low": 1067000,
+        "high": 1133000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 1100000,
+        "low": 1067000,
+        "high": 1133000,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "ochistitel-i-uvlazhnitel-vozdukha-philips-ac3737-2": {
+      "1": {
+        "price": 6909000,
+        "low": 6701730,
+        "high": 7116270,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 6909000,
+        "low": 6701730,
+        "high": 7116270,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "iphone-air-space-black-12256-gb": {
+      "1": {
+        "price": 13199000,
+        "low": 12803030,
+        "high": 13594970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 13199000,
+        "low": 12803030,
+        "high": 13594970,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "apple-iphone-17e-8256gb-soft-pink": {
+      "1": {
+        "price": 12039000,
+        "low": 11677830,
+        "high": 12400170,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 12039000,
+        "low": 11677830,
+        "high": 12400170,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "elektrobritva-nasadka-philips-qp210": {
+      "1": {
+        "price": 362000,
+        "low": 351140,
+        "high": 372860,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 362000,
+        "low": 351140,
+        "high": 372860,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "konteinernyi-pylesos-vc4100-cyclone-force-with-anti-tangle-turbine-390w": {
+      "1": {
+        "price": 2205000,
+        "low": 2138850,
+        "high": 2271150,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 2205000,
+        "low": 2138850,
+        "high": 2271150,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "smartfon-samsung-galaxy-s26-ultra-5g-black-512-gb": {
+      "1": {
+        "price": 15999000,
+        "low": 15519030,
+        "high": 16478970,
+        "method": "last",
+        "mae": 57142.857142857145,
+        "baseline_mae": 57142.857142857145
+      },
+      "7": {
+        "price": 15999000,
+        "low": 15519030,
+        "high": 16478970,
+        "method": "last",
+        "mae": 395540.28571428574,
+        "baseline_mae": 395540.28571428574
+      }
+    },
+    "samsung-galaxy-s25-silver-shadow-12256-gb": {
+      "1": {
+        "price": 11985000,
+        "low": 11625450,
+        "high": 12344550,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 11985000,
+        "low": 11625450,
+        "high": 12344550,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "xiaomi-redmi-note-15-pro-5g-12512-gb-glacier-blue": {
+      "1": {
+        "price": 5839128,
+        "low": 5663954,
+        "high": 6014302,
+        "method": "last",
+        "mae": 17023.428571428572,
+        "baseline_mae": 17023.428571428572
+      },
+      "7": {
+        "price": 5839128,
+        "low": 5663954,
+        "high": 6014302,
+        "method": "last",
+        "mae": 117844.57142857143,
+        "baseline_mae": 117844.57142857143
+      }
+    },
+    "televizor-samsung-ue43du8500uxuz-smart": {
+      "1": {
+        "price": 6769000,
+        "low": 6565930,
+        "high": 6972070,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 6769000,
+        "low": 5886000,
+        "high": 7652000,
+        "method": "last",
+        "mae": 378428.5714285714,
+        "baseline_mae": 378428.5714285714
+      }
+    },
+    "ukrasheniia-dlia-zhenshchin-i-devushek----jewstr-kampl44-ametis-17": {
+      "1": {
+        "price": 89000,
+        "low": 86330,
+        "high": 91670,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 89000,
+        "low": 86330,
+        "high": 91670,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "futbolka-oversaiz-s-printom-t-sod----will-ts5050-temnkor-l-ts5050": {
+      "1": {
+        "price": 119000,
+        "low": 115430,
+        "high": 122570,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 119000,
+        "low": 115430,
+        "high": 122570,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "kumho-solus-4s-ha32----vsesezonnaia-shina-all-weather----mchln-kumho32-4-dona-2255517": {
+      "1": {
+        "price": 5398990,
+        "low": 5237020,
+        "high": 5560960,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 5398990,
+        "low": 5237020,
+        "high": 5560960,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "noutbuk-apple-macbook-air-15-m3-16-gb": {
+      "1": {
+        "price": 16506600,
+        "low": 16011402,
+        "high": 17001798,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 16506600,
+        "low": 16011402,
+        "high": 17001798,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "liogkaia-osenniaia-i-zimnie-kurtki----lvshoes-kurtki-korichn-l": {
+      "1": {
+        "price": 420000,
+        "low": 407400,
+        "high": 432600,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 420000,
+        "low": 407400,
+        "high": 432600,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "vneshnii-akkumuliator-xiaomi-33w-power-bank-20000mah-integrated-cable-blue": {
+      "1": {
+        "price": 559000,
+        "low": 542230,
+        "high": 575770,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 559000,
+        "low": 542230,
+        "high": 575770,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "planshet-apple-ipad-air-13-m3-2025-wi-fi-256-gb": {
+      "1": {
+        "price": 13062000,
+        "low": 12670140,
+        "high": 13453860,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 13062000,
+        "low": 12670140,
+        "high": 13453860,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      }
+    },
+    "samsung-galaxy-a56-5g-8128gb-seryi": {
+      "1": {
+        "price": 5087500,
+        "low": 4934875,
+        "high": 5240125,
+        "method": "last",
+        "mae": 0,
+        "baseline_mae": 0
+      },
+      "7": {
+        "price": 5087500,
+        "low": 4893327,
+        "high": 5281673,
+        "method": "trend",
+        "mae": 78041,
+        "baseline_mae": 0
+      }
+    }
+  }
+}

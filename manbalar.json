@@ -1,0 +1,79 @@
+[
+  {
+    "id": "rights",
+    "topic": "Rights to accurate product and seller information, choice, quality and safety",
+    "url": "https://lex.uz/docs/-4704",
+    "title": "221-I, 4-modda",
+    "answer": {
+      "uz": "Xaridor mahsulot va sotuvchi haqida ishonchli ma’lumot olish, mahsulotni erkin tanlash hamda sifat va xavfsizlikni talab qilish huquqiga ega.",
+      "ru": "Покупатель вправе получить достоверные сведения о товаре и продавце, выбирать товар и требовать надлежащего качества и безопасности.",
+      "en": "A buyer has the right to reliable information about the product and seller, freedom of choice, quality and safety."
+    }
+  },
+  {
+    "id": "price",
+    "topic": "Advertised price, sale, suspected fake discount or inflated reference price; what to ask the shop",
+    "url": "https://raqobat.gov.uz/chakana-savdodagi-aksiya-va-chegirmalar-uchun-yangi-huquqiy-tartib-joriy-qilindi/",
+    "title": "Raqobat qo‘mitasi · chegirmalar",
+    "answer": {
+      "uz": "Qo‘mita izohiga ko‘ra, qishloq xo‘jaligi mahsulotlari istisno qilingan holda, chegirmagacha narx oldingi 30 kunning eng past narxiga tayanadi. Sotuvchidan aynan shu variantning narx tarixini so‘rang. NarxDalil ko‘rsatgan bozor o‘rtachasi sotuvchining o‘z tarixidan farq qilishi mumkin.",
+      "ru": "По разъяснению Комитета, кроме сельхозпродукции, цена до скидки определяется по минимуму за предыдущие 30 дней. Запросите у продавца историю цены именно этого варианта. Средняя рыночная цена в NarxDalil может отличаться от истории конкретного продавца.",
+      "en": "The Committee explains that, except for agricultural products, the pre-discount reference is the lowest price in the preceding 30 days. Ask the seller for the price history of this exact variant. The market average in NarxDalil may differ from that seller’s history."
+    }
+  },
+  {
+    "id": "delivery",
+    "topic": "Paid order did not arrive, delivery delayed, or an item was missing from the package",
+    "url": "https://raqobat.gov.uz/buyurtmadagi-kechiktirilgan-mahsulotlarni-istemolchiga-yetkazilishi-taminlandi/",
+    "title": "Yetkazilmagan buyurtma",
+    "answer": {
+      "uz": "Buyurtma raqami, va’da qilingan sana va to‘lov chekini saqlang. Sotuvchi yoki platformaga yozib, yetkazilmagan buyumlar ro‘yxatini va talabingizni ko‘rsating. Masala hal bo‘lmasa, shu dalillar bilan Raqobat qo‘mitasiga murojaat qiling.",
+      "ru": "Сохраните номер заказа, обещанную дату и чек. Напишите продавцу или площадке, перечислите недоставленные товары и укажите, чего вы просите. Если проблема не решится, направьте эти материалы в Комитет по конкуренции.",
+      "en": "Keep the order number, promised delivery date and receipt. Write to the seller or marketplace, list the undelivered items and state what you want resolved. If the issue remains unresolved, send that evidence to the Competition Committee."
+    }
+  },
+  {
+    "id": "payment",
+    "topic": "A card payment was charged twice for the same purchase",
+    "url": "https://cbu.uz/uz/press_center/question_answer/4173/",
+    "title": "Ikki marta yechilgan to‘lov",
+    "answer": {
+      "uz": "Bank ilovasida ikkala tranzaksiyaning sanasi va summasini tekshiring. Bitta xarid uchun ikkita to‘lov o‘tgan bo‘lsa, chek bilan sotuvchidan takroriy to‘lovni bekor qilishni so‘rang. Zarur bo‘lsa kartangizni chiqargan bankka murojaat qiling.",
+      "ru": "Проверьте даты и суммы обеих операций в приложении банка. Если за одну покупку прошло два платежа, покажите чек продавцу и попросите отменить повторный платёж. При необходимости обратитесь в банк, выпустивший карту.",
+      "en": "Check the dates and amounts of both transactions in your banking app. If two payments went through for one purchase, show the receipt to the merchant and ask them to reverse the duplicate. Contact your card issuer if needed."
+    }
+  },
+  {
+    "id": "faq",
+    "topic": "FAQ: where to find official answers and basic consumer rights",
+    "url": "https://raqobat.gov.uz/xizmatlar/ko-p-beriladigan-savollar/",
+    "title": "Raqobat qo‘mitasi · FAQ",
+    "answer": {
+      "uz": "Qo‘mitaning FAQ sahifasida iste’molchi huquqlari, mahsulot sifati va to‘lov bo‘yicha savollarga javoblar bor. «Iste’molchilarning asosiy huquqlari» bandida sotuvchi va mahsulot haqidagi axborot huquqi tushuntiriladi.",
+      "ru": "В FAQ Комитета есть ответы о правах покупателя, качестве и оплате. Раздел об основных правах объясняет право на информацию о товаре и продавце.",
+      "en": "The Committee’s FAQ covers consumer rights, product quality and payment. Its basic rights section explains the right to information about the product and the seller."
+    }
+  },
+  {
+    "id": "procedure",
+    "topic": "How to submit and track a consumer complaint online",
+    "url": "https://raqobat.gov.uz/istemolchi-murojaati-yangi-elektron-tizimi-ishga-tushirildi/",
+    "title": "Raqobat qo‘mitasi · Iste’molchi murojaati",
+    "answer": {
+      "uz": "Qo‘mitaning «Iste’molchi murojaati» tizimi orqali murojaat yuborish, uning holatini kuzatish va natijasini ko‘rish mumkin. Quyidagi rasmiy sahifada tizim haqida ma’lumot berilgan.",
+      "ru": "Через электронную систему Комитета можно направить обращение, отслеживать его статус и узнать результат. Описание системы приведено на официальной странице ниже.",
+      "en": "The Committee’s electronic service lets consumers submit an appeal, track its status and view the outcome. The official page below describes the service."
+    }
+  },
+  {
+    "id": "template",
+    "topic": "Draft or sample letter or complaint about a promotion",
+    "url": "https://raqobat.gov.uz/istemolchi-murojaati-yangi-elektron-tizimi-ishga-tushirildi/",
+    "title": "Raqobat qo‘mitasi · murojaat tartibi",
+    "answer": {
+      "uz": "Jamoa tuzgan murojaat namunasi\nKimga: [sotuvchi yoki tashkilot]\n[Sana] kuni [mahsulot va variant] uchun [eski narx] va [aksiya narxi] ko‘rsatildi. Iltimos, avvalgi narx qaysi ma’lumotga asoslanganini tushuntiring va aksiya shartlarini tekshiring.\nIlova: [mavjud narxnoma, skrinshot yoki chek].",
+      "ru": "Пример обращения от команды\nКому: [продавец или организация]\n[Дата] для [товар и вариант] были указаны цены [до скидки] и [по акции]. Прошу пояснить основание прежней цены и проверить условия акции.\nПриложение: [имеющиеся ценник, снимок экрана или чек].",
+      "en": "Sample letter drafted by the team\nTo: [seller or organisation]\nOn [date], [product and variant] was offered at [sale price] with [previous price] as the reference. Please explain the basis for the previous price and check the promotion terms.\nAttachment: [available price tag, screenshot or receipt]."
+    }
+  }
+]

@@ -1,0 +1,1 @@
+2026-11-23 nashri. Hozirgi asosiy katalog: katalog-30-kun.csv va market.json. 238 ta mahsulot varianti. MANBALAR.txt va 50-mahsulot-30-kun.csv birinchi nashr qamrovini tasvirlaydi. Tarixiy qatorlar Farq.uz ochiq mahsulot grafiklaridan. Aniq variant URL har bir qatorda.

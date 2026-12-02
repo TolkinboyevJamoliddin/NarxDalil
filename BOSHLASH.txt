@@ -1,0 +1,98 @@
+NarxDalil
+=========
+
+Windows’da BOSHLASH.cmd faylini oching. Python 3.9 yoki yangiroq
+versiya yetarli. Brauzer odatda http://127.0.0.1:18769/ manzilida
+ochiladi. Port band bo‘lsa, aniq manzil terminalda chiqadi.
+Dasturni yopish uchun terminalda Ctrl+C bosing.
+
+Xaridor uchun
+-------------
+• Takliflar bo‘limida model yoki variant kodini yozing, kerak bo‘lsa
+  platformani tanlang. Rang, xotira va holatni ko‘rib chiqing.
+• Chegirmani tekshirishda eski narx va yakuniy narxni yoki chegirma
+  foizini kiriting. Redmi Buds 6 Play uchun tayyor misol bor.
+  Sotuvchi e’loni tanlansa, aksiya sanasidan oldingi 30 kun ko‘riladi.
+  To‘liq qamrov bo‘lsa, eski narx shu e’lonning minimumiga taqqoslanadi.
+  Bozor arxividagi signal simulyatsiyada o‘qitilgan modeldan chiqadi.
+• Prognoz sahifasi 1 va 7 kunlik narxni oxirgi kuzatuv sanasiga bog‘laydi.
+  Import qilingan ma’lumotlar kamida 30 kun ketma-ket davom etgan va
+  har kuni ikki sotuvchidan kuzatuv bo‘lsa, shu tarix ishlatiladi.
+• Maslahatchi o‘zbekcha, ruscha va inglizcha javob beradi. Buyurtma
+  kechikishi, takroriy to‘lov, nuqson va shikoyat haqida yozib ko‘ring.
+  Asosiy javoblar oflayn ishlaydi. Mahalliy Ollama o‘rnatilgan bo‘lsa,
+  u qo‘shimcha savollarni mavjud manbalarga yo‘naltiradi.
+
+CSV import
+----------
+Ma’lumotlar bo‘limidan CSV ustunlari namunasini yuklang. UTF-8 kodlash,
+vergul ajratgich va quyidagi sarlavhalardan foydalaning.
+
+sku,name,platform,seller,offer_id,condition,stock,observed_on,price_uzs,source_url
+
+• sku — aynan shu rang, hajm, xotira va komplekt uchun barcha
+  platformalarda bir xil variant kodi. Mavjud variant kodi uning
+  kartochkasidan olinadi. Yangi variantga yangi kod bering, nomini
+  keyingi fayllarda bir xil yozing.
+• platform — masalan uzum, yandex, olx, olcha, asaxiy yoki mediapark.
+  Yangi platforma uchun kichik lotin harflaridan kod tanlang.
+• seller va offer_id — sotuvchi nomi va barqaror e’lon kodi.
+• condition — new yoki used. stock — in_stock, out_of_stock yoki unknown.
+• observed_on — YYYY-MM-DD, O‘zbekiston sanasi. Har bir e’lon va sana
+  uchun bitta yozuv kiriting. Tarixiy aksiya dalili uchun shu kunning
+  eng past amaldagi narxini oling. Bugungi raqib taklifi uchun oxirgi
+  kuzatilgan joriy narx va mavjudlikni kiriting.
+• price_uzs — bir martalik to‘liq to‘lov, butun so‘mda. source_url —
+  taklifning HTTPS havolasi.
+
+Bitta CSV faylda 10 000 tagacha yozuv qabul qilinadi. Aynan bir variant,
+platforma, sotuvchi, e’lon, holat va sana takror import qilinsa, yozuv
+yangilanadi. Ma’lumotlar data/narxdalil.sqlite3 faylida saqlanadi.
+
+Terminalda import va hisoblangan narxlarni eksport qilish:
+
+    python bozor.py takliflar.csv --export > narxlar.csv
+
+Avto narx
+---------
+Variantni tanlang, tannarx, komissiya, sof foyda ulushi, yuqori narx
+chegarasi va o‘z platformangiz bilan sotuvchi nomini kiriting.
+Dastur oxirgi 7 kundagi mavjud yangi takliflardan, o‘z do‘koningizni
+chiqarib, kamida ikki raqib sotuvchining medianasini hisoblaydi. Narx
+belgilangan minimal va maksimal chegaralarda bo‘ladi. Narx qoidasi
+yangi importdan keyin sahifa ochilganda yoki CSV olinganda qayta
+hisoblanadi. Narxlar uchun umumiy CSV eksporti mavjud.
+
+Uzum Market hisobida oddiy narxni yangilash
+-----------------------------------------
+Uzum sotuvchi kabinetidagi mos shop ID, product ID va SKU ID kerak.
+Uzum uchun narx qoidasi saqlanganidan keyin avval yuboriladigan narx
+va SKU ni ko‘ring. Quyidagi qiymatlar namuna.
+
+    python uzum_narx.py my-sku --shop-id 12 --product-id 34 --sku-id 56
+
+Sotuvchi kabinetidagi tahrirlash huquqiga ega API kalitini
+NARXDALIL_UZUM_TOKEN muhit o‘zgaruvchisiga kiriting. Tasdiqlangan
+narxni berib yangilang. Bu oddiy sotuv narxini o‘rnatadi. Mavjud aksiya
+ustida ishlayotgan mahsulot uchun avval kabinetdagi shartlarni tekshiring.
+
+    python uzum_narx.py my-sku --shop-id 12 --product-id 34 --sku-id 56 --apply --expected-price 120000
+
+Uzum API hujjati
+https://api-seller.uzum.uz/api/seller-openapi/swagger/swagger-ui/swagger-ui/index.html
+
+Platformalar bo‘yicha joriy narx kelishi CSV manbasiga bog‘liq.
+OLX, Yandex va qolgan platformalarga yozish uchun ularning sotuvchi
+integratsiyasi kerak. Uzum uchun jonli so‘rov sotuvchi kaliti bilan
+ishga tushiriladi.
+
+Dataset va tekshiruv
+--------------------
+334 ta qidiriladigan variant, 238 tasida bozor tarixi va 17 652 ta
+kunlik bozor yozuvi bor. 64 ta yangi ochiq narx qatori
+data/ochiq-takliflar.csv faylida. Ular bir martalik indekslangan
+kuzatuvlar. Kuzatuv sanasi noma’lum bo‘lsa sana ustuni bo‘sh.
+Arxiv qatorlari joriy avto narx hisobida ishlatilmaydi.
+Qo‘shimcha manba tafsilotlari data/MANBALAR.txt faylida.
+
+    python TEKSHIRISH.py
