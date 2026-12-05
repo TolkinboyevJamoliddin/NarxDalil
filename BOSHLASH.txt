@@ -1,98 +1,38 @@
-NarxDalil
-=========
+Getting started
 
-Windows’da BOSHLASH.cmd faylini oching. Python 3.9 yoki yangiroq
-versiya yetarli. Brauzer odatda http://127.0.0.1:18769/ manzilida
-ochiladi. Port band bo‘lsa, aniq manzil terminalda chiqadi.
-Dasturni yopish uchun terminalda Ctrl+C bosing.
+Open BOSHLASH.cmd on Windows with Python 3.9 or later installed. The default address is http://127.0.0.1:18769/. If that port is busy, use the address printed in the terminal. Press Ctrl+C to stop the app.
 
-Xaridor uchun
--------------
-• Takliflar bo‘limida model yoki variant kodini yozing, kerak bo‘lsa
-  platformani tanlang. Rang, xotira va holatni ko‘rib chiqing.
-• Chegirmani tekshirishda eski narx va yakuniy narxni yoki chegirma
-  foizini kiriting. Redmi Buds 6 Play uchun tayyor misol bor.
-  Sotuvchi e’loni tanlansa, aksiya sanasidan oldingi 30 kun ko‘riladi.
-  To‘liq qamrov bo‘lsa, eski narx shu e’lonning minimumiga taqqoslanadi.
-  Bozor arxividagi signal simulyatsiyada o‘qitilgan modeldan chiqadi.
-• Prognoz sahifasi 1 va 7 kunlik narxni oxirgi kuzatuv sanasiga bog‘laydi.
-  Import qilingan ma’lumotlar kamida 30 kun ketma-ket davom etgan va
-  har kuni ikki sotuvchidan kuzatuv bo‘lsa, shu tarix ishlatiladi.
-• Maslahatchi o‘zbekcha, ruscha va inglizcha javob beradi. Buyurtma
-  kechikishi, takroriy to‘lov, nuqson va shikoyat haqida yozib ko‘ring.
-  Asosiy javoblar oflayn ishlaydi. Mahalliy Ollama o‘rnatilgan bo‘lsa,
-  u qo‘shimcha savollarni mavjud manbalarga yo‘naltiradi.
+Compare offers
+Search by model or variant code. Check the colour, storage size and condition before comparing prices. The discount page includes a Redmi Buds 6 Play example. If the seller's listing has full coverage, the app checks the 30 days before the sale. The market signal uses a model trained on simulated data.
 
-CSV import
-----------
-Ma’lumotlar bo‘limidan CSV ustunlari namunasini yuklang. UTF-8 kodlash,
-vergul ajratgich va quyidagi sarlavhalardan foydalaning.
+Forecasts start from the last observation date. The app can use imported history when it covers at least 30 days in a row with observations from two sellers each day. The shopping assistant gives basic answers offline in Uzbek, Russian and English. A local Ollama installation can also direct follow-up questions to available sources.
+
+Import a CSV
+Download the template from the data page. Use UTF-8, commas and this header:
 
 sku,name,platform,seller,offer_id,condition,stock,observed_on,price_uzs,source_url
 
-• sku — aynan shu rang, hajm, xotira va komplekt uchun barcha
-  platformalarda bir xil variant kodi. Mavjud variant kodi uning
-  kartochkasidan olinadi. Yangi variantga yangi kod bering, nomini
-  keyingi fayllarda bir xil yozing.
-• platform — masalan uzum, yandex, olx, olcha, asaxiy yoki mediapark.
-  Yangi platforma uchun kichik lotin harflaridan kod tanlang.
-• seller va offer_id — sotuvchi nomi va barqaror e’lon kodi.
-• condition — new yoki used. stock — in_stock, out_of_stock yoki unknown.
-• observed_on — YYYY-MM-DD, O‘zbekiston sanasi. Har bir e’lon va sana
-  uchun bitta yozuv kiriting. Tarixiy aksiya dalili uchun shu kunning
-  eng past amaldagi narxini oling. Bugungi raqib taklifi uchun oxirgi
-  kuzatilgan joriy narx va mavjudlikni kiriting.
-• price_uzs — bir martalik to‘liq to‘lov, butun so‘mda. source_url —
-  taklifning HTTPS havolasi.
+Use the same sku for the same colour, size, storage and package across platforms. Give a new variant its own code and keep its name consistent. Choose a short lowercase platform code, for example uzum, yandex or olx. Use a stable seller name and offer_id.
 
-Bitta CSV faylda 10 000 tagacha yozuv qabul qilinadi. Aynan bir variant,
-platforma, sotuvchi, e’lon, holat va sana takror import qilinsa, yozuv
-yangilanadi. Ma’lumotlar data/narxdalil.sqlite3 faylida saqlanadi.
+Use new or used for condition. Stock values are in_stock, out_of_stock and unknown. Use YYYY-MM-DD for the local date in Uzbekistan. For historical checks, record the lowest valid daily price. For a current offer, use the latest observed price and stock status. Enter the full price in whole Uzbek som and the HTTPS address of the offer.
 
-Terminalda import va hisoblangan narxlarni eksport qilish:
+Import up to 10,000 rows per file. Importing the same variant, platform, seller, listing, condition and date updates the existing record. Records are saved in data/narxdalil.sqlite3.
 
+To import offers and export calculated prices in a terminal:
     python bozor.py takliflar.csv --export > narxlar.csv
 
-Avto narx
----------
-Variantni tanlang, tannarx, komissiya, sof foyda ulushi, yuqori narx
-chegarasi va o‘z platformangiz bilan sotuvchi nomini kiriting.
-Dastur oxirgi 7 kundagi mavjud yangi takliflardan, o‘z do‘koningizni
-chiqarib, kamida ikki raqib sotuvchining medianasini hisoblaydi. Narx
-belgilangan minimal va maksimal chegaralarda bo‘ladi. Narx qoidasi
-yangi importdan keyin sahifa ochilganda yoki CSV olinganda qayta
-hisoblanadi. Narxlar uchun umumiy CSV eksporti mavjud.
+Set a selling price
+Select the variant and enter your cost, commission, target profit margin, price limit, platform and seller name. The app uses the median price from at least two competing sellers with new items in stock in the last seven days. It excludes your own shop and applies your price limits. After new data arrives, open the pricing page or export the CSV to calculate the price again.
 
-Uzum Market hisobida oddiy narxni yangilash
------------------------------------------
-Uzum sotuvchi kabinetidagi mos shop ID, product ID va SKU ID kerak.
-Uzum uchun narx qoidasi saqlanganidan keyin avval yuboriladigan narx
-va SKU ni ko‘ring. Quyidagi qiymatlar namuna.
-
+Update a regular price on Uzum Market
+Get the shop, product and SKU IDs from your seller account. Save a pricing rule and preview the price first. These IDs are examples:
     python uzum_narx.py my-sku --shop-id 12 --product-id 34 --sku-id 56
 
-Sotuvchi kabinetidagi tahrirlash huquqiga ega API kalitini
-NARXDALIL_UZUM_TOKEN muhit o‘zgaruvchisiga kiriting. Tasdiqlangan
-narxni berib yangilang. Bu oddiy sotuv narxini o‘rnatadi. Mavjud aksiya
-ustida ishlayotgan mahsulot uchun avval kabinetdagi shartlarni tekshiring.
-
+Set NARXDALIL_UZUM_TOKEN to a seller API key with edit access. Check the terms of any active promotion. To apply a regular price, pass the price you confirmed:
     python uzum_narx.py my-sku --shop-id 12 --product-id 34 --sku-id 56 --apply --expected-price 120000
 
-Uzum API hujjati
-https://api-seller.uzum.uz/api/seller-openapi/swagger/swagger-ui/swagger-ui/index.html
+Uzum API documentation: https://api-seller.uzum.uz/api/seller-openapi/swagger/swagger-ui/swagger-ui/index.html
+Current prices depend on the imported source. Writing to other platforms requires their own seller integrations.
 
-Platformalar bo‘yicha joriy narx kelishi CSV manbasiga bog‘liq.
-OLX, Yandex va qolgan platformalarga yozish uchun ularning sotuvchi
-integratsiyasi kerak. Uzum uchun jonli so‘rov sotuvchi kaliti bilan
-ishga tushiriladi.
-
-Dataset va tekshiruv
---------------------
-334 ta qidiriladigan variant, 238 tasida bozor tarixi va 17 652 ta
-kunlik bozor yozuvi bor. 64 ta yangi ochiq narx qatori
-data/ochiq-takliflar.csv faylida. Ular bir martalik indekslangan
-kuzatuvlar. Kuzatuv sanasi noma’lum bo‘lsa sana ustuni bo‘sh.
-Arxiv qatorlari joriy avto narx hisobida ishlatilmaydi.
-Qo‘shimcha manba tafsilotlari data/MANBALAR.txt faylida.
-
-    python TEKSHIRISH.py
+Check the data
+The starter catalog has 334 variants. Of these, 238 have market history, with 17,652 daily records in total. The 64 rows in data/ochiq-takliflar.csv are one-time public observations. Unknown dates are left empty. Archive prices are excluded from current seller price calculations. See data/MANBALAR.txt for details. Run python TEKSHIRISH.py to check the app.

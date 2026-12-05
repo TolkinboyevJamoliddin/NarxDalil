@@ -1,7 +1,17 @@
-Uzum: 50 SKU bo‘yicha Farq.uz nashr qilgan bozor takliflaridan Uzum sotuvchilari ajratildi. Har qatorning source_url maydonida mahsulot kartochkasi bor. Kunlik bozor qatorlari bozor-narxlari.csv faylida. Ular 50 ta variantni va ayrim SKU uchun bir nechta platformani qamrab oladi.
-OLX: olx.csv asl e’lonlarga havolalar, sanalar, holat va so‘ralgan narxni saqlaydi. Rang yoki holat noma’lum bo‘lsa aniq SKU bilan birlashtirilmadi.
-Asaxiy: audio katalogining ochiq HTML sahifasidagi artikul, nom, to‘liq to‘lov va e’lon qilingan avvalgi narx. Sahifa https://asaxiy.uz/product/telefony-i-gadzhety/naushniki-i-auditexniki . Bu bir martalik katalog kuzatuvi.
-Yandex: indekslangan O‘zbekiston takliflari yandex.csv da.
-Ozon: Bright Data nashr qilgan Ozon.ru namunasi https://github.com/luminati-io/ozon-dataset-sample . ozon-ru.csv asl namunaning mahsulot va narx ustunlaridan tuzilgan. Bo‘sh qiymatlar asl holicha qoldi. currency ustunini tekshiring. Rossiya tanlanmasi O‘zbekiston prognoziga qo‘shilmagan. Asl sotuv va kuzatuv sanasi berilmagan joylarda sana yasalmagan.
-Ochiq sahifalardan tuzilgan jadvallar va chop etilgan Ozon namunasi turli manba turidir. Sotuv reytingi yoki haqiqiy soxta aksiya yorliqlari ulardan chiqarilmagan.
-Yangi katalog: ochiq-takliflar.csv faylida 60 ta Mediapark, 2 ta Asaxiy va 2 ta Olcha qatori bor. Har qatorda katalog yoki mahsulot sahifasining manzili bor. Mediapark’dagi telefonlar, kir yuvish mashinalari va changyutgichlar uchun to‘liq to‘lov narxi olingan. Qatorlar indekslangan sahifalardan olingani sababli aniq kuzatuv sanalari bo‘sh. Bu qatorlar avto narx va model o‘qitishda ishlatilmaydi.
+Data sources
+
+Uzum. Uzum seller offers were selected from market offers published by Farq.uz for 50 SKUs. Each source_url links to a product page. The daily records in bozor-narxlari.csv cover 50 variants. Some appear on several platforms.
+
+OLX. olx.csv keeps original listing links, dates, item condition and asking prices. Items with an unknown colour or condition were kept separate from exact SKU matches.
+
+Asaxiy. The public audio catalog supplied product codes, names, full prices and advertised previous prices. These values come from one catalog snapshot.
+https://asaxiy.uz/product/telefony-i-gadzhety/naushniki-i-auditexniki
+
+Yandex. yandex.csv contains indexed offers from Uzbekistan.
+
+Ozon. ozon-ru.csv uses the product and price columns from a public Russian marketplace sample published by Bright Data. Empty fields were kept. Check the currency column. The Russian sample is excluded from forecasts for Uzbekistan. Missing sale and observation dates were left empty.
+https://github.com/luminati-io/ozon-dataset-sample
+
+Public catalog snapshot. ochiq-takliflar.csv contains 60 Mediapark rows, two Asaxiy rows and two Olcha rows. Each row links to a catalog or product page. Mediapark prices cover phones, washing machines and vacuum cleaners paid for in full. Exact observation dates are unknown because the rows came from indexed pages. These rows are excluded from seller price calculations and model training.
+
+The public page tables and the published Ozon sample come from different sources. They do not provide sales rankings or verified labels for false discounts.
